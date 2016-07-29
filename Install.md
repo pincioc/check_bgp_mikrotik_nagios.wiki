@@ -6,6 +6,6 @@ Save in the same folder of the script the Mtik.pm perl API module downloadable f
 
 Install nagios plugin perl and common modules
 
- apt-get install libnagios-plugin-perl nagios-plugins-common
+`apt-get install libnagios-plugin-perl nagios-plugins-common`
 
 
