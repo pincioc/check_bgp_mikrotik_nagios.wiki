@@ -1,5 +1,3 @@
-Welcome to the check_bgp_mikrotik_nagios wiki!
-
 Save in the same folder of the script the Mtik.pm perl API module downloadable from https://github.com/ellocofray/mikrotik-perl-api
 
 **For Debian/Ubuntu**
