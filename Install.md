@@ -1,4 +1,4 @@
-Save in the same folder of the script the Mtik.pm perl API module downloadable from https://github.com/ellocofray/mikrotik-perl-api
+Save in the same folder of the script the Mtik.pm perl API module downloadable from https://github.com/efaden/MikroTikPerl
 
 **For Debian/Ubuntu**
 
